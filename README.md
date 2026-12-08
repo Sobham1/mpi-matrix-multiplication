@@ -1,5 +1,5 @@
 # Assignment on Distributed Matrix Multiplication Using MPI
-##CSE-230710007059
+## CSE-230710007059
 
 This project multiplies two fixed-size 5 x 5 matrices in parallel using MPI and C.
 
